@@ -15,6 +15,8 @@ git clone --depth 1 https://github.com/deerionhq/airfoil-polars
 python3 airfoil-polars/examples/read_polar.py e387 200000 9
 ```
 
+The same data as Parquet tables: [huggingface.co/datasets/deerion/airfoil-polars](https://huggingface.co/datasets/deerion/airfoil-polars)
+
 `data/index.json` lists every airfoil with its thickness `t` and camber `c` as fractions of the chord.
 `data/polars/<id>.json.gz` holds one airfoil:
 
@@ -41,7 +43,7 @@ trailing edge. Coordinates of the UIUC sections are from the archive dated 2026-
   2.2 % and cl by at most 0.026.
 - **Source errors.** 17 airfoils had points that are clearly wrong in the source file, such as a wrong sign or digit.
   These points were removed. Two more had a point listed twice.
-- **Spikes.** 809 isolated points that jump away from both neighbours were removed.
+- **Spikes.** 810 isolated points that jump away from both neighbours were removed.
 - **Left out.** 36 catalogue entries or sections are not included: self-intersecting NACA shapes, parts of multi-element
   airfoils and similar. `tools/corrections.json` lists every exclusion and correction with its reason.
 
@@ -67,6 +69,7 @@ python3 tools/check.py .
 ```
 
 A full run takes days. The scripts need only the Python standard library. Spike removal is not part of `generate.py`.
+Results can differ slightly between XFOIL builds: angles near the convergence limit may converge on one machine and not on another.
 
 ## License
 

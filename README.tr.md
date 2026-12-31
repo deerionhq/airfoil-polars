@@ -15,6 +15,8 @@ git clone --depth 1 https://github.com/deerionhq/airfoil-polars
 python3 airfoil-polars/examples/read_polar.py e387 200000 9
 ```
 
+Aynı verinin Parquet tabloları: [huggingface.co/datasets/deerion/airfoil-polars](https://huggingface.co/datasets/deerion/airfoil-polars)
+
 `data/index.json` bütün profilleri kalınlık (`t`) ve kamberle (`c`) listeler; ikisi de veterin oranıdır.
 `data/polars/<id>.json.gz` tek bir profili tutar. Bir polar, `[alfa, cl, cd, cdp, cm, üst yüzey geçiş yeri]` satırlarından oluşur.
 Alfa -12° ile 22° arasında 0,25° adımla ilerler. Yakınsamayan açılar listede yoktur.
