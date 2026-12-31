@@ -1,0 +1,175 @@
+{
+ "excluded": {
+  "naca7120": "self-intersecting geometry (extreme camber near the nose)",
+  "naca7121": "self-intersecting geometry (extreme camber near the nose)",
+  "naca7122": "self-intersecting geometry (extreme camber near the nose)",
+  "naca7123": "self-intersecting geometry (extreme camber near the nose)",
+  "naca7124": "self-intersecting geometry (extreme camber near the nose)",
+  "naca7125": "self-intersecting geometry (extreme camber near the nose)",
+  "naca8118": "self-intersecting geometry (extreme camber near the nose)",
+  "naca8119": "self-intersecting geometry (extreme camber near the nose)",
+  "naca8120": "self-intersecting geometry (extreme camber near the nose)",
+  "naca8121": "self-intersecting geometry (extreme camber near the nose)",
+  "naca8122": "self-intersecting geometry (extreme camber near the nose)",
+  "naca8123": "self-intersecting geometry (extreme camber near the nose)",
+  "naca8124": "self-intersecting geometry (extreme camber near the nose)",
+  "naca8125": "self-intersecting geometry (extreme camber near the nose)",
+  "naca9115": "self-intersecting geometry (extreme camber near the nose)",
+  "naca9116": "self-intersecting geometry (extreme camber near the nose)",
+  "naca9117": "self-intersecting geometry (extreme camber near the nose)",
+  "naca9118": "self-intersecting geometry (extreme camber near the nose)",
+  "naca9119": "self-intersecting geometry (extreme camber near the nose)",
+  "naca9120": "self-intersecting geometry (extreme camber near the nose)",
+  "naca9121": "self-intersecting geometry (extreme camber near the nose)",
+  "naca9122": "self-intersecting geometry (extreme camber near the nose)",
+  "naca9123": "self-intersecting geometry (extreme camber near the nose)",
+  "naca9124": "self-intersecting geometry (extreme camber near the nose)",
+  "naca9125": "self-intersecting geometry (extreme camber near the nose)",
+  "30p-30n": "multi-element airfoil or one element of it, not a unit-chord section",
+  "30p-30n-main": "multi-element airfoil or one element of it, not a unit-chord section",
+  "30p-30n-slat": "multi-element airfoil or one element of it, not a unit-chord section",
+  "30p-30n-flap": "multi-element airfoil or one element of it, not a unit-chord section",
+  "r1145msf": "multi-element airfoil or one element of it, not a unit-chord section",
+  "r1145msm": "multi-element airfoil or one element of it, not a unit-chord section",
+  "ua79sff": "multi-element airfoil or one element of it, not a unit-chord section",
+  "ua79sfm": "multi-element airfoil or one element of it, not a unit-chord section",
+  "e664ex": "chord is 1.2, so Re and coefficients would use the wrong reference length",
+  "naca1": "not a closed airfoil contour",
+  "fx79w470a": "47 % thick with an open base; the result depends on where the base is cut"
+ },
+ "te_gap": {
+  "ah79100b": 0.001,
+  "dsma523a": 0.001,
+  "e340": 0.001,
+  "e341": 0.001,
+  "fx3": 0.001,
+  "fx38153": 0.001,
+  "fx60177": 0.001,
+  "fx72150b": 0.001,
+  "fx72ls160": 0.001,
+  "kenmar": 0.001,
+  "mh150": 0.001,
+  "strand": 0.001,
+  "fx62k131": 0.001
+ },
+ "dropped_points": {
+  "bw050209": [
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "dga1182": [
+   [
+    0.15,
+    0.0265
+   ],
+   [
+    0.3,
+    -0.033
+   ]
+  ],
+  "du861372": [
+   [
+    0.0143074,
+    -0.0112452
+   ],
+   [
+    0.297947,
+    0.0635972
+   ]
+  ],
+  "eh3012": [
+   [
+    0.0,
+    0.00095
+   ],
+   [
+    0.003,
+    0.00911
+   ]
+  ],
+  "eiffel371": [
+   [
+    0.7,
+    0.0045
+   ]
+  ],
+  "eiffel430": [
+   [
+    0.3,
+    0.102
+   ]
+  ],
+  "goe229": [
+   [
+    0.05575,
+    0.06404
+   ]
+  ],
+  "goe388": [
+   [
+    0.04933,
+    0.02789
+   ]
+  ],
+  "goe451": [
+   [
+    0.02495,
+    0.0
+   ]
+  ],
+  "ma409": [
+   [
+    0.65,
+    0.06154
+   ]
+  ],
+  "naca63206": [
+   [
+    0.6002,
+    0.03012
+   ]
+  ],
+  "naca633218": [
+   [
+    0.2485,
+    0.09949
+   ]
+  ],
+  "naca63a210": [
+   [
+    0.50012,
+    0.05637
+   ]
+  ],
+  "nacam12": [
+   [
+    0.15,
+    -0.03
+   ]
+  ],
+  "rc1064c": [
+   [
+    0.92202,
+    0.01045
+   ]
+  ],
+  "stcyr234": [
+   [
+    0.6,
+    0.019
+   ]
+  ],
+  "wb140": [
+   [
+    0.175,
+    -0.0405
+   ]
+  ]
+ },
+ "doubled_points": [
+  "e337",
+  "e817"
+ ]
+}
