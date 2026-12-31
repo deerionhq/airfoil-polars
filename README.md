@@ -27,6 +27,7 @@ The same data as Parquet tables: [huggingface.co/datasets/deerion/airfoil-polars
 | `pts` | outline as `x0, y0, x1, y1, ...`, from the trailing edge over the upper surface and back |
 | `polars.n9`, `polars.n5` | polars for Ncrit 9 and 5, keyed by Reynolds number |
 | `shifted` | polars solved at a slightly different Re (3 %) because XFOIL stalled at the exact value |
+| `patched` | rows re-solved at a nearby Re, as `[alpha, solved Re]` pairs |
 | `teGap` | trailing edge opened by this fraction of the chord before solving |
 | `dropped` | faulty source points that were removed |
 
@@ -44,6 +45,10 @@ trailing edge. Coordinates of the UIUC sections are from the archive dated 2026-
 - **Source errors.** 17 airfoils had points that are clearly wrong in the source file, such as a wrong sign or digit.
   These points were removed. Two more had a point listed twice.
 - **Spikes.** 810 isolated points that jump away from both neighbours were removed.
+- **False low-drag solutions.** At some exact Re values XFOIL locks onto a false solution with roughly half the real drag.
+  Suspicious rows were solved again at up to four Reynolds numbers within 4 %. 6,850 rows were replaced and 1,501 were removed
+  because no reliable value was found. As a check, 661 random rows were solved again at Re ±2 %: 638 matched, 22 did not
+  converge both times, in 1 the two new solutions disagreed, and no false low-drag value was found.
 - **Left out.** 36 catalogue entries or sections are not included: self-intersecting NACA shapes, parts of multi-element
   airfoils and similar. `tools/corrections.json` lists every exclusion and correction with its reason.
 
@@ -68,7 +73,7 @@ python3 tools/build_index.py .
 python3 tools/check.py .
 ```
 
-A full run takes days. The scripts need only the Python standard library. Spike removal is not part of `generate.py`.
+A full run takes days. The scripts need only the Python standard library. Spike removal and the false low-drag check are not part of `generate.py`.
 Results can differ slightly between XFOIL builds: angles near the convergence limit may converge on one machine and not on another.
 
 ## License

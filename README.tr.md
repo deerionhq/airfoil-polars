@@ -28,6 +28,7 @@ Alanların tam açıklaması, yöntem ve yeniden üretme adımları [İngilizce 
 - XFOIL en yüksek cl'yi genelde fazla verir, stall sonrasındaki cd güvenilir değildir.
 - En az güvenilir bölge Re 20.000 ile 50.000 arasıdır.
 - 90.860 polardan 205 tanesi boş, 1.297 tanesinde ani cl sıçraması var.
+- XFOIL bazı Reynolds değerlerinde cd'yi yarıya yakın gösteren sahte çözüme takılıyor. 6.850 satır yakın bir Reynolds'ta yeniden çözülüp değiştirildi (`patched`), 1.501 satır silindi.
 - 13 profilin firar kenarı veterin %0,1'i kadar açıldı, 17 profilde kaynaktaki hatalı noktalar atıldı.
 - Çıkarılan ve düzeltilen her profil, nedeniyle birlikte `tools/corrections.json` dosyasında yazılı.
 
